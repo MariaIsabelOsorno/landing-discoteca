@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discoteca Eclipse Club - Landing Page</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Eclipse Club</h1>
+    <p>Música, luces y experiencias nocturnas en Medellín</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Sobre Nosotros</a>
+    <a href="#servicios">Productos o Servicios</a>
+    <a href="#contacto">Contáctanos</a>
+    <a href="#login">Inicio de sesión</a>
+    <a href="#sitios">Sitios de interés</a>
+  </nav>
+
+  <main>
+    <section id="inicio">
+      <h2>Inicio</h2>
+      <p>Bienvenidos a Eclipse Club, el espacio ideal para disfrutar música en vivo, DJ invitados y noches temáticas cada fin de semana.</p>
+    </section>
+
+    <section id="nosotros">
+      <h2>Sobre Nosotros</h2>
+      <p>No somos cualquier club nocturno, nosotros estamos enfocados en brindar sonido profesional, ambiente seguro y programación musical variada para nuestros asistentes.</p>
+    </section>
+
+    <section id="servicios">
+      <h2>Productos o Servicios</h2>
+      <ul>
+        <li>Zona General y Zona VIP</li>
+        <li>Noches temáticas y presentación de DJ</li>
+        <li>Reserva de mesas para celebraciones</li>
+      </ul>
+
+      <h3>Galería de imágenes</h3>
+      <div class="galeria">
+        <img src="multimedia/111.jpeg" alt="Pista de baile">
+        <img src="multimedia/222.jpeg" alt="Cabina de DJ">
+        <img src="multimedia/333.jpeg" alt="Evento temático">
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contáctanos</h2>
+      <form method="POST" action="">
+        <label>Nombre:</label><br>
+        <input type="text" name="nombre" required placeholder="Tu nombre"><br>
+
+        <label>Correo:</label><br>
+        <input type="email" name="correo" required placeholder="correo@ejemplo.com"><br>
+
+        <label>Mensaje o reserva:</label><br>
+        <textarea name="mensaje" rows="4" required placeholder="Escribe tu consulta"></textarea><br>
+
+        <input type="submit" value="Enviar">
+      </form>
+    </section>
+
+<section id="login">
+      <h2>Inicio de sesión</h2>
+      <form method="POST" action="">
+        <label>Usuario o correo:</label><br>
+        <input type="email" name="usuario" required placeholder="usuario@ejemplo.com"><br>
+
+        <label>Contraseña:</label><br>
+        <input type="password" name="password" required placeholder="Contraseña"><br>
+
+        <input type="submit" value="Ingresar">
+      </form>
+    </section>
+
+    <section id="sitios">
+      <h2>Sitios de interés</h2>
+      <ul>
+        <li><a href="https://www.sena.edu.co" target="_blank">SENA</a></li>
+        <li><a href="https://open.spotify.com" target="_blank">Listas Musicales</a></li>
+      </ul>
+    </section>
+    
+  </main>
+
+  <footer>
+    <p>Eclipse Club - Proyecto Landing Page con Git y GitHub</p>
+  </footer>
+</body>
+</html>
